@@ -1,5 +1,7 @@
 # jekyll-tailwind-blank
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/jekyll-tailwind-blank)
+
 This is a barebones project to run jekyll with tailwind on GitHub Pages.
 
 ## Usage
